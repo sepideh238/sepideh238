@@ -12,9 +12,16 @@ I am a passionate Front-end Developer dedicated to mastering the art of building
 
 ---
 
+### ⭐ Featured Projects
+- **Project 1** – React app (routing, API, state management) → [Repo link](#)
+- **Project 2** – JavaScript mini project → [Repo link](#)
+- **Project 3** – UI practice (Tailwind) → [Repo link](#)
+
+---
+
 ### 📊 GitHub Stats
-![Sepideh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sepideh238&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sepideh238&layout=compact&theme=radical)
+![Sepideh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sepideh238&show_icons=true&theme=radical&cache_seconds=1800)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sepideh238&layout=compact&theme=radical&cache_seconds=1800)
 
 ---
 
@@ -26,8 +33,8 @@ I am a passionate Front-end Developer dedicated to mastering the art of building
 ---
 
 ### 📫 Let's Connect!
-- 💼 LinkedIn: [Coming Soon - Updating my professional profile]
-- 📧 Email: [sepideh.mihanzadeh@gmail.com]
+- 📧 Email: [sepideh.mihanzadeh@gmail.com](mailto:sepideh.mihanzadeh@gmail.com)
+- 💼 LinkedIn: Updating (will be added soon)
 
 ---
 "The best way to predict the future is to invent it." – Alan Kay
