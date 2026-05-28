@@ -33,7 +33,7 @@ I am a passionate Front-end Developer dedicated to mastering the art of building
 ---
 
 ### 📫 Let's Connect!
-- 📧 Email: [sepideh.mihanzadeh@gmail.com](mailto:sepideh.mihanzadeh@gmail.com)
+- 📧 Email: <a href="mailto:sepideh.mihanzadeh@gmail.com">sepideh.mihanzadeh@gmail.com</a>
 - 💼 LinkedIn: Updating (will be added soon)
 
 ---
